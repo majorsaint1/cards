@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Symbiotic Facts</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Symbiotic Protocol</h1>
+            <p class="subtitle">Tap any card to reveal fascinating facts</p>
+        </header>
+        
+        <div class="card-pile">
+            <!-- Fact Card 1 -->
+            <div class="fact-card" data-stack-index="0" onclick="revealCard(this)">
+                <div class="card-front">
+                    <div class="card-icon">🔐</div>
+                    <h3>Modular Restaking Protocol</h3>
+                    <p class="tap-hint">Tap to reveal</p>
+                </div>
+                <div class="card-back">
+                    <h3>Modular Restaking Protocol</h3>
+                    <p>Symbiotic is a modular restaking protocol designed to let any blockchain network access shared security.</p>
+                </div>
+            </div>
+
+            <!-- Fact Card 2 -->
+            <div class="fact-card" data-stack-index="1" onclick="revealCard(this)">
+                <div class="card-front">
+                    <div class="card-icon">💎</div>
+                    <h3>Multiple Collateral Types</h3>
+                    <p class="tap-hint">Tap to reveal</p>
+                </div>
+                <div class="card-back">
+                    <h3>Multiple Collateral Types</h3>
+                    <p>It allows multiple types of collateral (not just a single native token).</p>
+                </div>
+            </div>
+
+            <!-- Fact Card 3 -->
+            <div class="fact-card" data-stack-index="2" onclick="revealCard(this)">
+                <div class="card-front">
+                    <div class="card-icon">🏦</div>
+                    <h3>Vaults Are Central</h3>
+                    <p class="tap-hint">Tap to reveal</p>
+                </div>
+                <div class="card-back">
+                    <h3>Vaults Are Central</h3>
+                    <p>Vaults are central: users lock collateral inside vaults that specify conditions and terms.</p>
+                </div>
+            </div>
+
+            <!-- Fact Card 4 -->
+            <div class="fact-card" data-stack-index="3" onclick="revealCard(this)">
+                <div class="card-front">
+                    <div class="card-icon">⚙️</div>
+                    <h3>Operators Perform Work</h3>
+                    <p class="tap-hint">Tap to reveal</p>
+                </div>
+                <div class="card-back">
+                    <h3>Operators Perform Work</h3>
+                    <p>Operators perform work for networks using collateral delegated from vaults.</p>
+                </div>
+            </div>
+
+            <!-- Fact Card 5 -->
+            <div class="fact-card" data-stack-index="4" onclick="revealCard(this)">
+                <div class="card-front">
+                    <div class="card-icon">🌐</div>
+                    <h3>Network Integration</h3>
+                    <p class="tap-hint">Tap to reveal</p>
+                </div>
+                <div class="card-back">
+                    <h3>Network Integration</h3>
+                    <p>Networks connect to Symbiotic to borrow security for their services (e.g., oracles, rollups, bridges).</p>
+                </div>
+            </div>
+
+            <!-- Fact Card 6 -->
+            <div class="fact-card" data-stack-index="5" onclick="revealCard(this)">
+                <div class="card-front">
+                    <div class="card-icon">📊</div>
+                    <h3>Shared Security Markets</h3>
+                    <p class="tap-hint">Tap to reveal</p>
+                </div>
+                <div class="card-back">
+                    <h3>Shared Security Markets</h3>
+                    <p>The protocol enables shared security markets, letting networks compete for secure collateral.</p>
+                </div>
+            </div>
+
+            <!-- Fact Card 7 - Resolvers & Slashing -->
+            <div class="fact-card" data-stack-index="6" onclick="revealCard(this)">
+                <div class="card-front">
+                    <div class="card-icon">🛡️</div>
+                    <h3>Resolvers & Slashing</h3>
+                    <p class="tap-hint">Tap to reveal</p>
+                </div>
+                <div class="card-back">
+                    <h3>Resolvers & Slashing</h3>
+                    <ul>
+                        <li>Symbiotic introduces resolvers, special entities that can veto proposed slashing events.</li>
+                        <li>Resolvers are optional — vaults choose whether to use them.</li>
+                        <li>A vault can mix coverage: e.g., some collateral with resolvers, some without.</li>
+                        <li>Resolvers are reusable across networks, making slashing risk management modular.</li>
+                        <li>Symbiotic separates slashing logic from operator obligation logic.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Fact Card 8 - Collateral Model -->
+            <div class="fact-card" data-stack-index="7" onclick="revealCard(this)">
+                <div class="card-front">
+                    <div class="card-icon">💰</div>
+                    <h3>Collateral Model</h3>
+                    <p class="tap-hint">Tap to reveal</p>
+                </div>
+                <div class="card-back">
+                    <h3>Collateral Model</h3>
+                    <ul>
+                        <li>Collateral can come from native tokens, LP tokens, liquid staking tokens, or other ERC-20 assets.</li>
+                        <li>Vaults define terms, including slashing conditions, resolvers, and supported operators.</li>
+                        <li>Collateral from a single vault can secure many networks at once.</li>
+                        <li>Vaults enable customizable risk profiles depending on what collateral users want to restake.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Fact Card 9 - Operators -->
+            <div class="fact-card" data-stack-index="8" onclick="revealCard(this)">
+                <div class="card-front">
+                    <div class="card-icon">👷</div>
+                    <h3>Operators</h3>
+                    <p class="tap-hint">Tap to reveal</p>
+                </div>
+                <div class="card-back">
+                    <h3>Operators</h3>
+                    <ul>
+                        <li>Operators opt into networks by meeting vault conditions and providing collateral.</li>
+                        <li>Networks can design custom modules for how they use operators (e.g., validation, proving, data tasks).</li>
+                        <li>Symbiotic is designed to support new networks launching without their own token security.</li>
+                        <li>Operators can work for multiple networks simultaneously, increasing capital efficiency.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Fact Card 10 - Modularity -->
+            <div class="fact-card" data-stack-index="9" onclick="revealCard(this)">
+                <div class="card-front">
+                    <div class="card-icon">🧩</div>
+                    <h3>Fully Modular Design</h3>
+                    <p class="tap-hint">Tap to reveal</p>
+                </div>
+                <div class="card-back">
+                    <h3>Fully Modular Design</h3>
+                    <p>Symbiotic is built to be fully modular: networks, operators, resolvers, and vaults plug into each other like components.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
